@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I design, develop, and optimize end-to-end AI systems and high-throughput software architectures. From building AI-powered fighter pilot helmets funded by a ₹15 Lakh MSME Defence grant to benchmarking LLM systems, I engineer scalable solutions for real-world impact.
         </p>
       </div>
     </div>

@@ -87,24 +87,23 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>DEVELOP</h3>
+              <h3>AI & MACHINE LEARNING</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                Developing high-precision AI/ML models, deep neural networks (CNNs), and real-time biosignal processing (EEG/ECG, SpO2). Designing rigorous benchmarks, test harnesses, and evaluators for autonomous LLM agents.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Three.js</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Css</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">PHP</div>
-                <div className="what-tags">MySql</div>
+                <div className="what-tags">PyTorch</div>
+                <div className="what-tags">TensorFlow</div>
+                <div className="what-tags">Scikit-Learn</div>
+                <div className="what-tags">Pandas</div>
+                <div className="what-tags">CNNs & SVR</div>
+                <div className="what-tags">Embedded ML</div>
+                <div className="what-tags">Signal Processing</div>
+                <div className="what-tags">LLM Evaluation</div>
+                <div className="what-tags">n8n</div>
+                <div className="what-tags">Docker</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,22 +127,24 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
+              <h3>BACKEND & SYSTEMS</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                Engineering scalable backend architectures, RESTful APIs, and hardware-interfacing microservices. Building robust data pipelines for aerospace/defence telemetry, structured databases, and dynamic web platforms.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Blender</div>
-                <div className="what-tags">Zbrush</div>
-                <div className="what-tags">UI Design</div>
-                <div className="what-tags">Motion</div>
-                <div className="what-tags">Rigging</div>
-                <div className="what-tags">3D Animation</div>
-                <div className="what-tags">Character Design</div>
-                <div className="what-tags">Modelling</div>
+                <div className="what-tags">Python</div>
+                <div className="what-tags">Java</div>
+                <div className="what-tags">C</div>
+                <div className="what-tags">TypeScript</div>
+                <div className="what-tags">JavaScript</div>
+                <div className="what-tags">React</div>
+                <div className="what-tags">Flask</div>
+                <div className="what-tags">Django</div>
+                <div className="what-tags">MongoDB</div>
+                <div className="what-tags">SQL</div>
+                <div className="what-tags">Azure</div>
               </div>
               <div className="what-arrow"></div>
             </div>

@@ -94,10 +94,12 @@ body {
 .techstack {
   width: 100%;
   position: relative;
-  height: var(--vh);
+  height: 100vh;
+  min-height: 700px;
   margin: auto;
-  margin-top: 50px;
-  margin-bottom: -100px;
+  margin-top: 100px;
+  margin-bottom: 50px;
+  clear: both;
 }
 
 .techstack h2 {
